@@ -22,17 +22,25 @@ Para esta aplicación se utilizaron las siguientes herramientas:
 Vamos a utilizar Git, para el proceso de clonar el proyecto existente
 abrimos una terminal Node.js y nos ubicamos en la carpeta donde vamos a querer el repositorio
 
+Ejemplo de instalacion: https://platzi.com/angular/tutoriales/clonar-repositorio-angular-desde-github/
+
 1. Descargar e instalar Node.js
 
 2. git clone https://github.com/FabianVirguez/angular-firestore.git
 
-Una vez se termine el proceso vamos a correr el siguiente comando para iniciar el servidor modo Desarrollador.
+Una vez clonado nuestro proyecto nos movemos al interior de la carpeta del mismo, y ejecutamos el comando npm install. Recuerden que si ejecutan este comando dese sistemas unix deberá estar precedido por sudo, para darle permisos, y si lo ejecutan desde windows recuerden inicial la consola con privilegios de administrador.
 
-3.  ng serve
+3. npm install 
 
-Si todo fue exitoso en consola nos va mostrar la url : http://localhost:4200
+nos descargara todas las dependencias necesarias para poder ejecutar nuestro proyecto angular en el servidor local.
 
-Aqui se encuentra nuestra aplicación funcional en modo desarrollador
+4. npm start 
+
+Finalmente usamos el comando npm start para levantar nuestro servidor.
+
+Si todo fue exitoso vamos la url : http://localhost:4200
+
+Aquí se encuentra nuestra aplicación funcional local
 
 
 
