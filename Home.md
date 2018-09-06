@@ -1,0 +1,31 @@
+# Bienvenido a la aplicación angular-firestore wiki!
+
+Es una aplicación desarrollada en AngularJs 5, Bootstrap 4.1 con conexion a firebase base de datos gratuita que nos ofrece google.
+La aplicación contiene funcionalidades como:
+* Interfaz amigable incluyendo la librería de Bootstrap
+* Para el Login solicita un correo electrónico y contraseña, adicional se incluye autenticacion con cuenta de google existente
+* Se incluye formulario de registro mediante correo electronico y contraseña datos basicos para el registro
+* validación de cuenta de logueo y control de rutas (URL) brindado seguridad
+* Funcionalidad CRUD el cual dispone de un formulario donde se solicita de manera sencilla y practica un titulo y descripción de la tarea pendiente por parte del usuario, como tal se listan las tareas almacenadas en Firebase, dando la posibilidad de editar y eliminar la información que no se necesite.
+
+## Herramientas utilizadas
+Para esta aplicación se utilizaron las siguientes herramientas:
+* Base de datos Firebase de Google : https://console.firebase.google.com
+* AngularJS 5
+* Node.js : https://nodejs.org/en/
+* Gestor de Dependencias nmp : https://www.npmjs.com/
+* Editor de codigo Visual Code para Windows, Sublime Text demas sistemas, o cualquier otro
+
+## Pasos para Instalación Repositorio angular-firestore
+Vamos a utilizar Git, para el proceso de clonar el proyecto existente
+abrimos una terminal y nos ubicamos en la carpeta donde vamos a querer el repositorio
+
+1. git clone https://github.com/FabianVirguez/angular-firestore.git
+Una vez se termine el proceso vamos a correr el siguiente comando para iniciar el servidor modo Desarrollador
+2.  ng serve
+Si todo fue exitoso en consola nos va mostrar la url : http://localhost:4200
+3. Abrir esa url en el navegador que tenga disponible
+
+
+
+
