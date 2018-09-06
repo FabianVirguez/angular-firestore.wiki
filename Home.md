@@ -14,17 +14,25 @@ Para esta aplicación se utilizaron las siguientes herramientas:
 * AngularJS 5
 * Node.js : https://nodejs.org/en/
 * Gestor de Dependencias nmp : https://www.npmjs.com/
+* AngularCli
 * Editor de codigo Visual Code para Windows, Sublime Text demas sistemas, o cualquier otro
 
 ## Pasos para Instalación Repositorio angular-firestore
-Vamos a utilizar Git, para el proceso de clonar el proyecto existente
-abrimos una terminal y nos ubicamos en la carpeta donde vamos a querer el repositorio
 
-1. git clone https://github.com/FabianVirguez/angular-firestore.git
+Vamos a utilizar Git, para el proceso de clonar el proyecto existente
+abrimos una terminal Node.js y nos ubicamos en la carpeta donde vamos a querer el repositorio
+
+1. Descargar e instalar Node.js
+
+2. git clone https://github.com/FabianVirguez/angular-firestore.git
+
 Una vez se termine el proceso vamos a correr el siguiente comando para iniciar el servidor modo Desarrollador
-2.  ng serve
+3.  ng serve
+
 Si todo fue exitoso en consola nos va mostrar la url : http://localhost:4200
-3. Abrir esa url en el navegador que tenga disponible
+
+Aqui se encuentra nuestra aplicación funcional en modo desarrollador
+
 
 
 
